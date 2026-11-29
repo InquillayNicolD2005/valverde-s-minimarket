@@ -10,3 +10,4 @@ Thumbs.db
 node_modules/
 client/dist/
 node_modules
+.vercel

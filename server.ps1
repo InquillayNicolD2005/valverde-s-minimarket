@@ -1,5 +1,5 @@
 $port = 8080
-$path = "c:\Users\HP\Downloads\valverdes\valverdes"
+$path = Split-Path -Parent $MyInvocation.MyCommand.Path
 
 $listener = New-Object System.Net.HttpListener
 $listener.Prefixes.Add("http://localhost:$port/")
